@@ -1,0 +1,15 @@
+Source: osmo-banc-node
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/node
+Rules-Requires-Root: no
+
+Package: osmo-banc-node
+Architecture: all
+Depends: ${misc:Depends}, bash
+Description: GSM bench module node: the identity of a machine in the network: node number, address plan, displayed operator
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/node.
